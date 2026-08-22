@@ -14,6 +14,7 @@
 | [[Security]] | Capability-гейт, Landlock, секреты, поставка |
 | [[Configuration]] | config.toml: провайдеры, agent, sandbox, memory |
 | [[Extensions]] | Скиллы, субагенты, плагины, каталоги |
+| [[MCP-Server]] | berimor как MCP-сервер для внешних агентов |
 | [[Releases]] | Порядок релизов, evidence, совместимость |
 
 ## Быстрые ссылки
