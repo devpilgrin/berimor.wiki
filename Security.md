@@ -19,3 +19,12 @@
 ## Отчётность
 
 Уязвимости — через [SECURITY.md](https://github.com/devpilgrin/berimor/blob/main/SECURITY.md). Независимый аудит: [docs/audit-2026-07-31.md](https://github.com/devpilgrin/berimor/blob/main/docs/audit-2026-07-31.md) — все находки закрыты или осознанно задокументированы.
+
+## Rego-политика (0.41.0)
+
+Внешний OPA/Rego-файл поверх статических правил гейта — через regorus
+(in-process, без sidecar). Конфиг: `[gate] rego_policy = "policy.rego"`,
+`environment = "prod"`. Политика видит `input.tool`, `input.args`,
+`input.mutates`, `input.environment`; контракт — `package berimor`,
+`deny contains msg if { ... }`. Может только запрещать строже статики;
+ошибка вычисления — fail-closed.
