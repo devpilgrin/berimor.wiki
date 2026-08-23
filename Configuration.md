@@ -30,7 +30,9 @@ local_ctx_tokens = 8192            # контекст локального (с 0
 [agent]
 max_turns = 32                 # потолок ходов на сообщение/шаг
 tool_result_max_chars = 8000   # pruner наблюдений; 0 = выкл
-compact_threshold_chars = 100000  # compaction чата; 0 = выкл
+compact_threshold_chars = 100000  # compaction истории чата; 0 = выкл
+breaker_failures = 3           # circuit breaker: сбоев подряд до размыкания; 0 = выкл
+breaker_cooldown_secs = 120    # секунд до полуоткрытой пробы  # compaction чата; 0 = выкл
 ```
 
 ## Правила (с 0.37.0)

@@ -13,6 +13,7 @@
 | 0.34.0 | Бюджет ходов: страж зацикливания (StuckLoop), `[agent] max_turns` 12→32 |
 | 0.35.0–.2 | TUI: полоса прокрутки (интерактивная), чистое выделение; EOF-ремонт медиации; контекст локального 8192 |
 | 0.36.0 | Заимствования из DeepSeek Harness: pruner наблюдений, Landlock-песочница, compaction чата |
+| 0.38.0 | Волна A: circuit breaker провайдеров (skip + half-open + алерт), атрибуция стоимости (`model_usage`, `berimor cost`) |
 | 0.37.0 | По мотивам Harness AI 3.0: слой правил (`.berimor/rules/`), `berimor mcp-serve` (MCP наружу), GitHub Action `devpilgrin/berimor-action@v1` |
 
 ## Порядок релиза
