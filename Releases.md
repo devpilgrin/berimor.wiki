@@ -13,6 +13,7 @@
 | 0.34.0 | Бюджет ходов: страж зацикливания (StuckLoop), `[agent] max_turns` 12→32 |
 | 0.35.0–.2 | TUI: полоса прокрутки (интерактивная), чистое выделение; EOF-ремонт медиации; контекст локального 8192 |
 | 0.36.0 | Заимствования из DeepSeek Harness: pruner наблюдений, Landlock-песочница, compaction чата |
+| 0.44.0 | Волна G: ACP-адаптер — berimor как внешний агент для Zed/редакторов (stdio NDJSON) |
 | 0.43.0 | Волна F: berimor как GitHub App — вебхуки в serve, JWT/installation token, ответ комментарием (docs/marketplace/ghapp.md) |
 | 0.42.0 | Волна E: Qdrant-адаптер Facts (HNSW), кэш ответов по точному хэшу — план волн закрыт |
 | 0.41.0 | Волна D: Rego-правила capability-гейта (`[gate] rego_policy`, regorus in-process) |
